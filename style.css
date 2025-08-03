@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* header layout start */
+
+.image-layout > img{
+    margin-left: 150px;
+    margin-top: 30px;
+}
+#home{
+    position: absolute;
+    top: 40px;
+    left: 450px;
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+ }
+
+ #about{
+    position: absolute;
+    top: 40px;
+    left: 540px;
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+}
+
+ #training{
+    position: absolute;
+    top: 40px;
+    left: 650px;
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+ }
+ 
+ #contact{
+    position: absolute;
+    top: 40px;
+    left: 760px;
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+ }
+ 
+ /* header end */
+
+.font {
+  font-family: "Catamaran", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+}
+
+.content{
+    position: absolute;
+    top: 200px;
+    left: 150px;
+    color: rgb(12, 97, 12);
+    font-size: 20px;
+}
+.paras{
+    color: rgb(146, 143, 143);
+    position: absolute;
+    bottom: 280px;
+    left: 150px;
+}
+
+.fonts {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.paras > img{
+    position: absolute;
+    left: 730px ;
+    bottom: -35px;
+}
+ 
+.mission{
+    border: 2px;
+}
+
+.mission > img{
+    position: absolute;
+    left: 150px;
+    top: 800px;
+}
+
+.content1{
+    color: rgb(12, 97, 12);
+    font-size: 20px;
+    position: absolute;
+    bottom: -45px;
+    left: 780px;
+}
+
+.paras1{
+    color: rgb(146, 143, 143);
+    position: absolute;
+    bottom: -340px;
+    left: 780px;
+}
+
+.image-layout3 > img{
+    border: 1px;
+    position: absolute;
+    bottom: -800px;
+    left: 45%;
+    border-radius: 50%;
+    width: 200px ;
+    height: 200px;
+}
+
+.content3{
+    position: absolute;
+    bottom: -900px;
+    left: 40%;
+    color: rgb(12, 97, 12);
+    font-size: 20px;
+}
+
+.paras2{
+    color: rgb(146, 143, 143);
+    position: absolute;
+    bottom: -930px;
+    left: 47%;
+    font-size: smaller;
+}
+
+.quotes{
+    position: absolute;
+    bottom: -980px;
+    left: 52%;
+}
+
+.paras3{
+    color: rgb(146, 143, 143);
+    position: absolute;
+    bottom: -1100px;
+    left: 37%;
+    text-align: center;
+}
+
+.head1{
+    position: absolute;
+    bottom: -1400px;
+    left: 30%;
+    color: rgb(12, 97, 12);
+    font-size: 20px;
+}
+
+.card-layout{
+ width: 300px;
+  margin: 20px;
+  border-radius: 20px;
+  display: inline-block;
+  /* transition: 0.9s ease; */
+  border-radius: 15%;
+}
+
+.card-layout:hover{
+    transform: scale(1.1);
+}
+
+.image-layout5{
+     padding: 5px 5px 10px 5px;
+     position: absolute;
+     bottom: -1800px;
+     left: 10%;
+     
+}
+
+.image-layout6{
+     padding: 5px 5px 10px 5px;
+     position: absolute;
+     bottom: -1800px;
+     left: 35%;
+}
+
+.image-layout7{
+     padding: 5px 5px 10px 5px;
+     position: absolute;
+     bottom: -1800px;
+     left: 60%;
+}
+
+.image-layout8{
+     padding: 5px 5px 10px 5px;
+     position: absolute;
+     bottom: -2100px;
+     left: 25%;
+}
+
+.image-layout9{
+     padding: 5px 5px 10px 5px;
+     position: absolute;
+     bottom: -2100px;
+     left: 55%;
+}
+
+.visible{
+    visibility: hidden;
+}
+
+.pictures{
+    color: rgb(12, 97, 12);
+    font-size: 20px;
+    position: absolute;
+    bottom:  -2400px;
+    left: 20%;
+}
+
+.Sessions > img{
+     position: absolute;
+     bottom: -2700px;
+     left: 10%;
+}
+
+.images-1 > img{
+     position: absolute;
+     bottom: -2700px;
+     left: 34%;
+}
+
+.images-2{
+      position: absolute;
+     bottom: -2909px;
+     left: 57%;
+}
+
+.images-3{
+     position: absolute;
+     bottom: -3180px;
+     left: 10%;
+}
+
+.images-4{
+     position: absolute;
+     bottom: -3170px;
+     left: 57%;
+}
+
+.images-5{
+     position: absolute;
+     bottom: -3170px;
+     left: 76%;
+}
+
+.contact1{
+    color: rgb(103, 101, 104);
+    padding: 20px;
+    border: 15px;
+}
+
+.contact-info{
+    position: absolute;
+    bottom: -4100px;
+    left: 26%;
+    padding: 30px;
+}
+
+.padding{
+    padding: 30px;
+
+
+}
+
+.input1{
+    padding: 8px;
+    margin: 30px;
+}
+
+label{
+    font-size: 20px;
+    color: grey;
+}
+
+.text{
+    margin: 30px;
+    padding: 40px;
+}
+
+button{
+    margin: 20px;
+    padding-left: 45%;
+    padding-right: 38%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    background-color: rgb(12, 97, 12);
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+}
